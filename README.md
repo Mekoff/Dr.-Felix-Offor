@@ -1,5 +1,3 @@
-# Dr.-Felix-Offor
-Professional Profile README
 # Hi there, I'm Dr. Felix Emeka Offor 👋
 ### MD (Radiologist) & MBA | Driving HealthTech Innovation through Scalable AI Strategy, Robust Clinical Governance, & Data-Driven Validated Frameworks
 
@@ -40,4 +38,3 @@ I actively collaborate with global healthtech startups, enterprise clinical netw
 ---
 > *“Synthesizing clinical precision with business strategy to architect safer, smarter, and globally scalable digital healthcare ecosystems.”*
 
-Initial profile setup
